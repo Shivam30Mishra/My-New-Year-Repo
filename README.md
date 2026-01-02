@@ -1,2 +1,2 @@
 # My-New-Year-Repo
-Starting my new year 2026 with new ideas &amp; projects.
+Starting my new year 2026 with new ideas &amp; projects with new energy....
